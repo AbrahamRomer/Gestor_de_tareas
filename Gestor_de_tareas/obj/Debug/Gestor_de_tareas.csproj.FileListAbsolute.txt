@@ -1,0 +1,11 @@
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\bin\Debug\Gestor_de_tareas.exe.config
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\bin\Debug\Gestor_de_tareas.exe
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\bin\Debug\Gestor_de_tareas.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.Form1.resources
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.Properties.Resources.resources
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.exe
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.pdb
+C:\Users\HP\Desktop\Visual 1 2025\Gestor_de_tareas\Gestor_de_tareas\obj\Debug\Gestor_de_tareas.exe.config
